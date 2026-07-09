@@ -15,6 +15,7 @@ A web application for retail traders to track, analyze, and stay on top of India
 - **Price alerts** — set target-price or percent-move alerts and get notified by email or browser push.
 - **Market overview** — Nifty 50 / Sensex snapshots, top gainers and losers, and sector heatmaps.
 - **Dark mode** — because markets are stressful enough.
+- **Advanced Anlytics** - Beyond insight -actionable 
 
 ---
 
